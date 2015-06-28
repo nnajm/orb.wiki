@@ -18,6 +18,7 @@
     - Export to Excel
 
 ##### Bugs: 
+- [Issue #12](https://github.com/nnajm/orb/issues/12): Header-col getting larger when click on a field button
 - [Issue #13](https://github.com/nnajm/orb/issues/13): aggregateFunc option of Field not working
 - [Issue #14](https://github.com/nnajm/orb/issues/14): Use of custom aggregation function displays wrong name
 - [Issue #16](https://github.com/nnajm/orb/issues/16): Pivot table displays empty instead of zero by default
