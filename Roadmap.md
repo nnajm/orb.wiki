@@ -1,0 +1,3 @@
+- Pagination
+- Move images out
+- Graphs
